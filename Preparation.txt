@@ -36,6 +36,7 @@ JavaScript :- 2
 React.js :- 2
 Redux :- 0.5
 Redux Saga(Middleware) :- 1
+Next.js :- 1
 
 Back-end:
 
